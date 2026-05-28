@@ -29,11 +29,12 @@ Then open `http://sentryusb.local` and the [Setup Wizard](Setup-Wizard-Guide) ta
 | **Community** | Radxa Rock Pi 4C+, Radxa Zero 3W | USB 3.0 OTG Reported working by users, not officially supported |
 
 Plus:
-- MicroSD card, **256 GB or larger** recommended
-- A **USB 3.0 data cable** (not charge-only) — Pi to your Tesla.
-  Use a 3.0 cable even on boards that only support USB 2.0 OTG: 3.0 cables
-  deliver more power, which keeps lower-end boards stable.
-- WiFi network with internet (for first-time setup and updates)
+
+*   MicroSD card, **256 GB or larger** recommended
+*   A **USB 3.0 data cable** (not charge-only) — Pi to your Tesla.
+    Use a 3.0 cable even on boards that only support USB 2.0 OTG: 3.0 cables
+    deliver more power, which keeps lower-end boards stable.
+*   WiFi network with internet (for first-time setup and updates)
 
 ## Quick Links
 
@@ -52,8 +53,8 @@ Plus:
 
 ## Links
 
-- **Site**: [sentryusb.com](https://sentryusb.com)
-- **GitHub**: [Sentry-Six/Sentry-USB-Rusty](https://github.com/Sentry-Six/Sentry-USB-Rusty)
-- **Releases**: [Latest](https://github.com/Sentry-Six/Sentry-USB-Rusty/releases/latest)
-- **Discord**: [Community chat](https://discord.gg/9QZEzVwdnt)
-- **License**: MIT
+*   **Site**: [sentryusb.com](https://sentryusb.com)
+*   **GitHub**: [Sentry-Six/Sentry-USB-Rusty](https://github.com/Sentry-Six/Sentry-USB-Rusty)
+*   **Releases**: [Latest](https://github.com/Sentry-Six/Sentry-USB-Rusty/releases/latest)
+*   **Discord**: [Community chat](https://discord.gg/9QZEzVwdnt)
+*   **License**: MIT

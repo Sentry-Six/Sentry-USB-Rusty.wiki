@@ -2,11 +2,11 @@
 
 Sentry USB can send you push notifications when:
 
-- An archive succeeds or fails
-- A drive fills up
-- Sentry events fire
-- The BLE keep-awake loses pairing
-- The Pi reboots or loses WiFi
+*   An archive succeeds or fails
+*   A drive fills up
+*   Sentry events fire
+*   The BLE keep-awake loses pairing
+*   The Pi reboots or loses WiFi
 
 Configure providers in the [Setup Wizard](Setup-Wizard-Guide#8-notifications), or anytime later under **Settings** → **Notifications**.
 
@@ -15,6 +15,7 @@ You can enable as many providers as you want at once.
 ## Providers
 
 ### Pushover
+
 Paid one-time-fee iOS / Android app. Most reliable for personal alerts.
 
 | Field | Where to get it |
@@ -23,6 +24,7 @@ Paid one-time-fee iOS / Android app. Most reliable for personal alerts.
 | App Key | Create an Application in the Pushover dashboard |
 
 ### ntfy
+
 Free, self-hostable push notifications. Subscribe to a topic on the [ntfy.sh](https://ntfy.sh) iOS / Android app.
 
 | Field | Example |
@@ -32,6 +34,7 @@ Free, self-hostable push notifications. Subscribe to a topic on the [ntfy.sh](ht
 | Priority | `3` (1=lowest, 5=highest) |
 
 ### Gotify
+
 Self-hosted push notification server. You run Gotify on a home server; the Android app receives the push.
 
 | Field | Example |
@@ -41,6 +44,7 @@ Self-hosted push notification server. You run Gotify on a home server; the Andro
 | Priority | `5` |
 
 ### Discord
+
 Posts to a Discord channel via a webhook.
 
 | Field | Where to get it |
@@ -48,6 +52,7 @@ Posts to a Discord channel via a webhook.
 | Webhook URL | Server Settings → Integrations → Webhooks → New Webhook → Copy URL |
 
 ### Telegram
+
 Posts via a Telegram bot.
 
 | Field | Where to get it |
@@ -56,6 +61,7 @@ Posts via a Telegram bot.
 | Bot Token | Create a bot with [@BotFather](https://t.me/botfather) |
 
 ### Slack
+
 Posts to a Slack channel via an Incoming Webhook.
 
 | Field | Where to get it |
@@ -63,6 +69,7 @@ Posts to a Slack channel via an Incoming Webhook.
 | Webhook URL | Slack App settings → Incoming Webhooks → Add to channel |
 
 ### Signal
+
 Sends via [signal-cli](https://github.com/AsamK/signal-cli) running on your network.
 
 | Field | Example |
@@ -72,26 +79,29 @@ Sends via [signal-cli](https://github.com/AsamK/signal-cli) running on your netw
 | To Number | `+15555550199` |
 
 ### Matrix
+
 Posts to a Matrix room.
 
 | Field | Example |
 |-------|---------|
 | Server URL | `https://matrix.org` |
 | Username | `yourname` |
-| Password | _your password_ |
+| Password | *your password* |
 | Room ID | `!roomid:matrix.org` |
 
 ### AWS SNS
+
 For automation / cloud workflows.
 
 | Field | Example |
 |-------|---------|
 | Region | `us-east-1` |
 | Access Key ID | `AKIA...` |
-| Secret Key | _your secret_ |
+| Secret Key | *your secret* |
 | Topic ARN | `arn:aws:sns:us-east-1:123:my-topic` |
 
 ### IFTTT
+
 Triggers an IFTTT applet by sending an event.
 
 | Field | Where to get it |
@@ -100,6 +110,7 @@ Triggers an IFTTT applet by sending an event.
 | Key | IFTTT Webhooks service → Documentation page → your key |
 
 ### Webhook
+
 Generic — POSTs a JSON payload to any URL. Useful for Home Assistant, n8n, Node-RED, etc.
 
 | Field | Example |
@@ -107,9 +118,10 @@ Generic — POSTs a JSON payload to any URL. Useful for Home Assistant, n8n, Nod
 | Webhook URL | `http://homeassistant.local:8123/api/webhook/sentryusb` |
 
 ### Mobile App (beta)
+
 Push notifications to the Sentry USB iOS companion app. Currently in beta. Toggle it on in the wizard if you've installed the app and paired it.
 
----
+***
 
 ## Testing notifications
 

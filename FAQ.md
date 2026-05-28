@@ -17,10 +17,11 @@ The optional [Sentry Cloud](Sentry-Cloud) service has a paid tier — see [sentr
 ## Can I use it without internet?
 
 Yes. Sentry USB only needs internet for:
-- **First-time setup** (downloads the binary, installs system packages).
-- **Updates** (auto-update checks).
-- **Cloud sync** (if you use Sentry Cloud).
-- Some **archive backends** (rclone to cloud storage).
+
+*   **First-time setup** (downloads the binary, installs system packages).
+*   **Updates** (auto-update checks).
+*   **Cloud sync** (if you use Sentry Cloud).
+*   Some **archive backends** (rclone to cloud storage).
 
 All local archive methods (CIFS, NFS, rsync to a LAN server) work offline.
 

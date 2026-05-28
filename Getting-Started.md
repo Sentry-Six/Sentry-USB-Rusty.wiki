@@ -8,21 +8,21 @@ Total time: roughly **10–15 minutes** of hands-on work, plus the time it takes
 
 You'll use **Raspberry Pi Imager** to write Pi OS to your microSD card.
 
-1. Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and open it.
-2. Insert your microSD card into your computer.
-3. Click **Choose Device** → pick your Pi model.
-4. Click **Choose OS** → **Raspberry Pi OS (other)** → **Raspberry Pi OS Lite (64-bit)**.
-5. Click **Choose Storage** → pick your SD card.
-6. Click **Next** → **Edit Settings** when it asks about customization.
+1.  Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and open it.
+2.  Insert your microSD card into your computer.
+3.  Click **Choose Device** → pick your Pi model.
+4.  Click **Choose OS** → **Raspberry Pi OS (other)** → **Raspberry Pi OS Lite (64-bit)**.
+5.  Click **Choose Storage** → pick your SD card.
+6.  Click **Next** → **Edit Settings** when it asks about customization.
 
 In the customization screen:
 
-- **General tab**:
-  - Set a **username** and **password**. Write them down.
-  - Tick **Configure wireless LAN** and enter your WiFi name and password.
-  - Set your **wireless LAN country**.
-- **Services tab**:
-  - Tick **Enable SSH** → **Use password authentication**.
+*   **General tab**:
+    *   Set a **username** and **password**. Write them down.
+    *   Tick **Configure wireless LAN** and enter your WiFi name and password.
+    *   Set your **wireless LAN country**.
+*   **Services tab**:
+    *   Tick **Enable SSH** → **Use password authentication**.
 
 > **Leave the hostname blank.** Sentry USB sets its own hostname during install.
 
@@ -30,9 +30,9 @@ Click **Save**, then **Yes** to apply, then **Yes** to erase the card.
 
 ## 2. Boot the Pi
 
-1. Eject the SD card from your computer and put it into the Pi.
-2. Power on the Pi with any USB power supply. (Later you'll move the Pi to the car and power it from the Tesla using the same port.)
-3. Wait about 60 seconds for it to boot and join your WiFi.
+1.  Eject the SD card from your computer and put it into the Pi.
+2.  Power on the Pi with any USB power supply. (Later you'll move the Pi to the car and power it from the Tesla using the same port.)
+3.  Wait about 60 seconds for it to boot and join your WiFi.
 
 ## 3. Find the Pi's IP address
 
@@ -74,13 +74,13 @@ The [Setup Wizard](Setup-Wizard-Guide) will walk you through the rest — pickin
 
 After you finish the Setup Wizard:
 
-1. Power down the Pi (run `sudo poweroff` over SSH, then unplug it from your power supply).
-2. Plug your USB 3.0 cable into your Tesla's **glovebox USB port** (newer Teslas) or one of the **front USB ports** (older Teslas).
-3. Plug the other end into the Pi.
-4. The Pi boots from the car's power. Within a few seconds, your dashcam icon will appear and start recording to the Pi.
+1.  Power down the Pi (run `sudo poweroff` over SSH, then unplug it from your power supply).
+2.  Plug your USB 3.0 cable into your Tesla's **glovebox USB port** (newer Teslas) or one of the **front USB ports** (older Teslas).
+3.  Plug the other end into the Pi.
+4.  The Pi boots from the car's power. Within a few seconds, your dashcam icon will appear and start recording to the Pi.
 
 ## Need help?
 
-- [Troubleshooting](Troubleshooting) — common install issues
-- [FAQ](FAQ)
-- [Discord](https://discord.gg/9QZEzVwdnt) — fastest answers
+*   [Troubleshooting](Troubleshooting) — common install issues
+*   [FAQ](FAQ)
+*   [Discord](https://discord.gg/9QZEzVwdnt) — fastest answers

@@ -6,18 +6,18 @@ The **Drives** tab catalogs every trip your Tesla took. Sentry USB builds each d
 
 Each drive card shows:
 
-- Start and end **locations** (geocoded from GPS)
-- **Battery** at start → at end
-- **Distance, duration, and FSD usage %**
-- A mini **route map**
+*   Start and end **locations** (geocoded from GPS)
+*   **Battery** at start → at end
+*   **Distance, duration, and FSD usage %**
+*   A mini **route map**
 
 The top of the page rolls up your selected time range into four totals: **DISTANCE**, **TIME**, **FSD**, and **DISENGAGEMENTS**.
 
 ## Filtering and sorting
 
-- **Time range chip** — Last 7 days by default; tap to pick a different window.
-- **Filter** — narrow the list by date / tag / other attributes.
-- **Sort** — date is the default; tap the sort header to change direction.
+*   **Time range chip** — Last 7 days by default; tap to pick a different window.
+*   **Filter** — narrow the list by date / tag / other attributes.
+*   **Sort** — date is the default; tap the sort header to change direction.
 
 ## Top-bar actions
 
@@ -36,13 +36,13 @@ Click **Select** in the top-right to enter multi-select mode. **Delete** works o
 
 Click any drive to open its full breakdown:
 
-- **Map** — the route with start/end markers
-- **Multi-camera viewer** — synchronized 6-camera playback of every clip in the drive, with HW3-aware adaptive grid and drift correction
-- **Speed** — average, max, and a speed-over-time chart
-- **Assisted driving** — FSD usage %, FSD distance, disengagements, accel pushes
-- **Odometer** — start, end, driven distance
-- **Battery** — start %, end %, used %
-- **Climate** — interior min/max, exterior average, HVAC runtime, with a temperature chart
+*   **Map** — the route with start/end markers
+*   **Multi-camera viewer** — synchronized 6-camera playback of every clip in the drive, with HW3-aware adaptive grid and drift correction
+*   **Speed** — average, max, and a speed-over-time chart
+*   **Assisted driving** — FSD usage %, FSD distance, disengagements, accel pushes
+*   **Odometer** — start, end, driven distance
+*   **Battery** — start %, end %, used %
+*   **Climate** — interior min/max, exterior average, HVAC runtime, with a temperature chart
 
 The **Odometer**, **Battery**, and **Climate** sections are populated by [Tesla BLE Telemetry](Tesla-BLE-Telemetry). They'll show "—" for drives recorded before BLE was paired.
 

@@ -18,10 +18,10 @@ Sampling cadence varies with what the car is doing — more frequent while drivi
 
 Tesla's dashcam clips carry GPS and timestamps but nothing else about the car's state. Pairing the Pi over BLE lets Sentry USB:
 
-- Show **battery deltas** per trip and across periods
-- Track **HVAC runtime and cabin temperature trends** alongside the drive's video
-- Use the **odometer** for accurate per-drive distance
-- Resolve **place names** for start/end locations instead of raw GPS
+*   Show **battery deltas** per trip and across periods
+*   Track **HVAC runtime and cabin temperature trends** alongside the drive's video
+*   Use the **odometer** for accurate per-drive distance
+*   Resolve **place names** for start/end locations instead of raw GPS
 
 BLE also doubles as the [Keep Awake](Setup-Wizard-Guide#7-keep-awake) mechanism — nudging the car during archive cycles so USB power stays on. One pairing serves both purposes.
 
@@ -29,8 +29,8 @@ BLE also doubles as the [Keep Awake](Setup-Wizard-Guide#7-keep-awake) mechanism 
 
 From **Settings → Tesla BLE**, two independent toggles control the BLE pipeline:
 
-- **Use BLE for telemetry** — reads battery, temps, HVAC, TPMS, odometer, and location. On by default once paired.
-- **Use BLE for keep-awake** — nudges the car over BLE during archive cycles so the dashcam keeps recording. Off by default; turn it on if you don't want to use TeslaFi / Tessie / a webhook.
+*   **Use BLE for telemetry** — reads battery, temps, HVAC, TPMS, odometer, and location. On by default once paired.
+*   **Use BLE for keep-awake** — nudges the car over BLE during archive cycles so the dashcam keeps recording. Off by default; turn it on if you don't want to use TeslaFi / Tessie / a webhook.
 
 You can run either, both, or neither.
 

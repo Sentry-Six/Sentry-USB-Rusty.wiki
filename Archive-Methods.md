@@ -15,7 +15,7 @@ For Windows file sharing, macOS file sharing, and most consumer NAS devices (Syn
 | Archive Server | `192.168.1.100` or `nas.local` |
 | Share Name | `TeslaCam` or `media/dashcam` |
 | Username | `tesla` |
-| Password | _your password_ |
+| Password | *your password* |
 | CIFS Version | leave blank unless you know you need 2.0 / 1.0 |
 
 If the connection fails, the most common cause is an older NAS that needs `CIFS_VERSION=2.0` set explicitly.
