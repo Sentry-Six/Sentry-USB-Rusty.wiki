@@ -43,8 +43,8 @@ Anything else is uncharted — community help on [Discord](https://discord.gg/9Q
 
 Nothing readable. Each route is encrypted on the Pi before it leaves your network. The cloud only ever sees ciphertext. Decryption happens in your browser when you sign in to view a drive — there's no key on the server.
 
+See [Sentry Cloud](Sentry-Cloud) for the short version, or [sentryusb.com](https://sentryusb.com) for the full pitch.
+
 ## Does it decrypt my encrypted Tesla cam files?
 
 No, Sentry USB is unable to decrypt your Tesla cam files. To continue using Sentry USB, we recommend disabling the encryption - which is enabled by default with update 2026.20.
-
-See [Sentry Cloud](Sentry-Cloud) for the short version, or [sentryusb.com](https://sentryusb.com) for the full pitch.
