@@ -10,7 +10,7 @@ No. Sentry USB is a third-party open-source project, not affiliated with Tesla.
 
 ## Does it cost anything?
 
-The Pi software itself is **free and open source** under the MIT license. You only pay for the hardware (Pi + SD card + cable).
+The Pi software itself is **free and open source** under the Polyform Noncommercial license. You only pay for the hardware (Pi + SD card + cable).
 
 The optional [Sentry Cloud](Sentry-Cloud) service has a paid tier — see [sentryusb.com](https://sentryusb.com) for details.
 
@@ -42,5 +42,9 @@ Anything else is uncharted — community help on [Discord](https://discord.gg/9Q
 ## What does Sentry Cloud see of my drives?
 
 Nothing readable. Each route is encrypted on the Pi before it leaves your network. The cloud only ever sees ciphertext. Decryption happens in your browser when you sign in to view a drive — there's no key on the server.
+
+## Does it decrypt my encrypted Tesla cam files?
+
+No, Sentry USB is unable to decrypt your Tesla cam files. To continue using Sentry USB, we recommend disabling the encryption - which is enabled by default with update 2026.20.
 
 See [Sentry Cloud](Sentry-Cloud) for the short version, or [sentryusb.com](https://sentryusb.com) for the full pitch.
