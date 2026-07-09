@@ -10,7 +10,7 @@ No. Sentry USB is a third-party open-source project, not affiliated with Tesla.
 
 ## Does it cost anything?
 
-The Pi software itself is **free and open source** under the MIT license. You only pay for the hardware (Pi + SD card + cable).
+The Pi software itself is **free** under the Polyform license. You only pay for the hardware (Pi + SD card + cable).
 
 The optional [Sentry Cloud](Sentry-Cloud) service has a paid tier — see [sentryusb.com](https://sentryusb.com) for details.
 
@@ -30,6 +30,10 @@ All local archive methods (CIFS, NFS, rsync to a LAN server) work offline.
 Sentry USB archives **whenever the Pi connects to a known WiFi network**. For most users, that means every time you park in your driveway or garage.
 
 To trigger manually, open the web UI and click the **Archive Sync** action at the top of the **Settings** page.
+
+## Does Tesla's increased dashcam recording history affect Sentry USB?
+
+No, it does not. We still recommend users to keep their dashcam partitions sized between ~40-60GB because the remaining space is used for your snapshots, which - depending on the remaining space - determines how much footage is ultimately saved. Keeping space for your snapshots means that on devices with more than 256 GB of storage, your Pi can save multiple days worth of footage before it's deleted.
 
 ## Can I run it on hardware other than a Raspberry Pi?
 
