@@ -80,8 +80,9 @@ After you finish the Setup Wizard:
 4.  The Pi boots from the car's power. Within a few seconds, your dashcam icon will appear and start recording to the Pi.
 > [!IMPORTANT]
 > Tesla introduced dashcam encryption in update 2026.20. At the moment, there is no way to decrypt the files on-device. To use Sentry USB, please disable "Encrypt Dashcam Recordings" in the settings.
-> To find the toggle, navigate to:
-> Settings -> Safety -> Dashcam
+> <br>
+> <br> **To find the toggle, navigate to:**
+> <br> Settings ➔ Safety ➔ Dashcam
 
 ## Need help?
 
