@@ -4,10 +4,9 @@ Turn a Raspberry Pi into a smart USB drive for your Tesla's dashcam.
 Clips archive themselves. A web UI lets you review, search, and back
 them up — no SSH, no config files.
 
-> [!NOTE]
-> **No prebuilt SD card image yet.** The install path is: flash stock **Raspberry Pi OS Lite (64-bit)**, SSH in, and run the one-liner below. A prebuilt image will come later — for now this is the only supported install route. Full step-by-step in [Getting Started](Getting-Started).
-
 ## Install in one line
+
+> **No prebuilt SD card image yet.** The install path is: flash stock **Raspberry Pi OS Lite (64-bit)**, SSH in, and run the one-liner below. A prebuilt image will come later — for now this is the only supported install route. Full step-by-step in [Getting Started](Getting-Started).
 
 On a Pi already running Pi OS:
 
@@ -17,7 +16,6 @@ sudo -i
 curl -fsSL https://raw.githubusercontent.com/Sentry-Six/Sentry-USB-Rusty/main/install-pi.sh | bash
 ```
 
-> [!Warning]
 > Refresh the apt cache first — Pi OS images bake in package lists that go stale as Debian publishes point releases, and a stale cache makes the install hit `404` errors.
 
 Then open `http://sentryusb.local` and the [Setup Wizard](Setup-Wizard-Guide) takes you the rest of the way.
