@@ -8,6 +8,13 @@ We can't speak for Tesla — read your warranty terms if it matters. The Pi conn
 
 No. Sentry USB is a third-party source available project, not affiliated with Tesla.
 
+## Can I use the new dashcam encryption feature with this?
+
+No. Tesla encrypts and stores the keys on the car and with your Tesla account. Decrypting the video file requires your Tesla credentials. To use Sentry USB, you must disable the dashcam encryption feature.
+
+To do so, find the toggle in your settings:
+Settings → Safety → Dashcam → "Encrypt Dashcam Recordings"
+
 ## Does it cost anything?
 
 The Pi software itself is **free and source-available** under the Polyform Noncommercial license. You only pay for the hardware (Pi + SD card + cable).
