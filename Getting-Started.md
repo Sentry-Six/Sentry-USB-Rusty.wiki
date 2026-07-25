@@ -82,7 +82,7 @@ After you finish the Setup Wizard:
 > Tesla introduced dashcam encryption in update 2026.20. At the moment, there is no way to decrypt the files on-device. To use Sentry USB, please disable "Encrypt Dashcam Recordings" in the settings.
 > <br>
 > <br> **To find the toggle, navigate to:**
-> <br> Settings ➔ Safety ➔ Dashcam
+> <br> Settings → Safety → Dashcam
 
 ## Need help?
 
