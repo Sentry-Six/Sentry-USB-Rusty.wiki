@@ -2,6 +2,7 @@
 
 Total time: roughly **10–15 minutes** of hands-on work, plus the time it takes to download and flash Pi OS.
 
+> [!NOTE]
 > **There's no prebuilt Sentry USB SD image yet.** You flash stock Raspberry Pi OS Lite first, then run the installer over SSH. A bundled image will come later — for now this is the only supported install path.
 
 ## 1. Flash the SD card
@@ -78,6 +79,7 @@ After you finish the Setup Wizard:
 2.  Plug your USB 3.0 cable into your Tesla's **glovebox USB port** (newer Teslas) or one of the **front USB ports** (older Teslas).
 3.  Plug the other end into the Pi.
 4.  The Pi boots from the car's power. Within a few seconds, your dashcam icon will appear and start recording to the Pi.
+
 > [!IMPORTANT]
 > Tesla introduced dashcam encryption in update 2026.20. At the moment, there is no way to decrypt the files on-device. To use Sentry USB, please disable "Encrypt Dashcam Recordings" in the settings.
 > <br>
