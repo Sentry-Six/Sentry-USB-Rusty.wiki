@@ -1,4 +1,4 @@
-��#� �T�r�o�u�b�l�e�s�h�o�o�t�i�n�g��
+����#� �T�r�o�u�b�l�e�s�h�o�o�t�i�n�g��
 ��
 �M�o�s�t� �i�n�s�t�a�l�l� �p�r�o�b�l�e�m�s� �f�a�l�l� �i�n�t�o� �a� �f�e�w� �b�u�c�k�e�t�s�.� �I�f� �y�o�u�r� �i�s�s�u�e� �i�s�n�'�t� �h�e�r�e�,� �p�i�n�g� �*�*�\[�D�i�s�c�o�r�d�]�(�h�t�t�p�s�:�/�/�d�i�s�c�o�r�d�.�g�g�/�9�Q�Z�E�z�V�w�d�n�t�)�*�*� �  �a�n�s�w�e�r�s� �c�o�m�e� �f�a�s�t� �a�n�d� �w�e�'�l�l� �a�d�d� �c�o�m�m�o�n� �o�n�e�s� �t�o� �t�h�i�s� �p�a�g�e� �o�v�e�r� �t�i�m�e�.��
 ��
