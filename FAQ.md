@@ -12,11 +12,11 @@ To disable it, go to "Safety" and it'll be under "Dashcam" as "Encrypt Dashcam R
 
 ## Does Tesla officially support this?
 
-No. Sentry USB is a third-party open-source project, not affiliated with Tesla.
+No. Sentry USB is a third-party source available project, not affiliated with Tesla.
 
 ## Does it cost anything?
 
-The Pi software itself is **free and source-available** under the Polyform license. You only pay for the hardware (Pi + SD card + cable).
+The Pi software itself is **free and source-available** under the Polyform Noncommercial license. You only pay for the hardware (Pi + SD card + cable).
 
 The optional [Sentry Cloud](Sentry-Cloud) service has a paid tier — see [sentryusb.com](https://sentryusb.com) for details.
 
