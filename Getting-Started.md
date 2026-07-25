@@ -3,9 +3,12 @@
 Total time: roughly **10–15 minutes** of hands-on work, plus the time it takes to download and flash Pi OS.
 
 > [!NOTE]
-> **There's no prebuilt Sentry USB SD image yet.** You flash stock Raspberry Pi OS Lite first, then run the installer over SSH. A bundled image will come later — for now this is the only supported install path.
+> **There's no prebuilt Sentry USB SD image yet.**
+> <br> For now, manual install is the only one supported. Requires a flash of stock Raspberry Pi OS Lite first, then run the installer over SSH. A bundled image will come later — for now this is the only supported install path.
 
-## 1. Flash the SD card
+## Manual Install
+
+### 1. Flash the SD card
 
 You'll use **Raspberry Pi Imager** to write Pi OS to your microSD card.
 
@@ -24,24 +27,23 @@ In the customization screen:
     *   Set your **wireless LAN country**.
 *   **Services tab**:
     *   Tick **Enable SSH** → **Use password authentication**.
-
-> **Leave the hostname blank.** Sentry USB sets its own hostname during install.
+* **Leave the hostname blank.** Sentry USB sets its own hostname during install.
 
 Click **Save**, then **Yes** to apply, then **Yes** to erase the card.
 
-## 2. Boot the Pi
+### 2. Boot the Pi
 
 1.  Eject the SD card from your computer and put it into the Pi.
 2.  Power on the Pi with any USB power supply. (Later you'll move the Pi to the car and power it from the Tesla using the same port.)
 3.  Wait about 60 seconds for it to boot and join your WiFi.
 
-## 3. Find the Pi's IP address
+### 3. Find the Pi's IP address
 
 Open your router's admin page in a browser. The address is usually **http://192.168.1.1** or **http://192.168.0.1** — check the sticker on the bottom of your router.
 
 Log in and find the device list (sometimes called "Connected Devices", "DHCP Clients", or "LAN Status"). Look for a device named **raspberrypi** and note its IP address (something like `192.168.1.47`).
 
-## 4. SSH in and install
+### 4. SSH in and install
 
 From your computer's terminal (Terminal on Mac, PowerShell on Windows):
 
@@ -59,11 +61,12 @@ sudo -i
 curl -fsSL https://raw.githubusercontent.com/Sentry-Six/Sentry-USB-Rusty/main/install-pi.sh | bash
 ```
 
+> [!IMPORTANT]
 > **Don't skip the `apt update && apt upgrade` step.** Pi OS images carry an apt cache from whenever the image was built. If Debian has published a point release since then, the cache points at `.deb` files that no longer exist on the mirrors and you'll see `404 Not Found` errors mid-install. The upgrade can take a couple of minutes — that's normal.
 
 The installer itself then takes 2–5 minutes. It downloads the Sentry USB binary, sets up the system service, installs mDNS, and renames the Pi to `sentryusb`. Your SSH session may drop near the end when the hostname changes — that's expected.
 
-## 5. Open the web UI
+### 5. Open the web UI
 
 Open your browser and go to:
 
@@ -71,7 +74,7 @@ Open your browser and go to:
 
 The [Setup Wizard](Setup-Wizard-Guide) will walk you through the rest — picking your archive method, configuring notifications, etc.
 
-## 6. Connect to your Tesla
+### 6. Connect to your Tesla
 
 After you finish the Setup Wizard:
 
