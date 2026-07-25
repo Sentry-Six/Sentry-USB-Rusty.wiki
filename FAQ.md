@@ -4,12 +4,6 @@
 
 We can't speak for Tesla — read your warranty terms if it matters. The Pi connects to a regular Tesla USB port the same way any USB drive does. It writes to itself, not to your car.
 
-## My clips are being saved, but I can't see or access them.
-
-If you know your files are being saved, but Sentry USB can't see them and you are unable to access them, Dashcam Encryption may be enabled on your vehicle. At the moment, Sentry USB does not support Dashcam Encryption and we require that you disable it before use.
-
-To disable it, go to "Safety" and it'll be under "Dashcam" as "Encrypt Dashcam Recordings". Disable that toggle and Sentry USB should work as intended.
-
 ## Does Tesla officially support this?
 
 No. Sentry USB is a third-party source available project, not affiliated with Tesla.
