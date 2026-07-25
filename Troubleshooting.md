@@ -24,6 +24,13 @@ The car isn't seeing the Pi as a USB drive.
 4.  Power-cycle the Pi (unplug, wait 5 seconds, plug back in).
 5.  SSH into the Pi and check the main service: `systemctl status sentryusb`. It includes the USB-gadget functionality; there is no separate `sentryusb-gadget` systemd unit.
 
+## My clips are being saved, but I can't see or access them.
+
+If you know your files are being saved, but Sentry USB can't see them and you are unable to access them, Dashcam Encryption may be enabled on your vehicle. At the moment, Sentry USB does not support Dashcam Encryption and we require that you disable it before use.
+
+To disable it, go to:
+<br> Settings → Safety → Dashcam → "Encrypt Dashcam Recordings"
+
 ## BLE Keep Awake stops working / can't pair
 
 The Bluetooth keep-awake holds your Tesla awake by talking to the car over BLE. If pairing fails or the connection drops, **Logs → Bluetooth** has a live diagnostic dump.
