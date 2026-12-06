@@ -28,12 +28,12 @@ Some settings are applied by running setup, which restarts the Pi. Those are mar
 
 *   **Footage & archive:** the archive method and server, the drive sizes, **Music share**, the external data drive and the filesystem, and under **Advanced** the SMB options.
 *   **Car:** the keep-awake method and its details, and **Sentry Mode**.
-*   **Network & remote access:** the hostname and the WiFi access point.
+*   **Network & remote access:** the WiFi access point.
 *   **Display & units:** the time zone.
 *   **Security & privacy:** the web login.
 *   **System & maintenance:** the clock battery.
 
-Everything else is saved as soon as you change it. Which clips are archived and **Archive delay** count from the next archive, **Snapshot interval** from the next snapshot, and the temperature settings within a minute.
+Everything else is saved as soon as you change it. Which clips are archived and **Archive delay** count from the next archive, **Snapshot interval** from the next snapshot, and the temperature settings within a minute. A new **Device hostname** applies at once too: the Pi then answers at the new `<name>.local`, and the row links to it.
 
 A setting marked **Restart** isn't applied when you change it. It waits in a bar at the bottom of the page, which counts the changes and offers two buttons:
 
@@ -87,6 +87,8 @@ Two more checks:
 If past charges are tagged Home and would end up outside the new area, it offers to keep them under another name (**Keep & move**) or to **Move without keeping them**.
 
 ## Travel Mode
+
+Travel Mode is for a Pi that stays online while you drive, for example through a phone hotspot or a travel router in the car. Normally the Pi disconnects its drive from the car to archive; with Travel Mode on, the drive stays connected so the dashcam keeps recording, and the Pi archives in the background at a set pace.
 
 **Travel Mode** is a switch under **Network & remote access → Away Mode**, with **How often to take snapshots** and **Retry quickly after failures**. They take effect at once. They can't be changed while an archive is running.
 
